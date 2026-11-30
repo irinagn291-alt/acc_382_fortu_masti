@@ -14,9 +14,10 @@ targets:
   RidgeWard:
     type: application
     platform: iOS
-    sources: [Source]
+    sources: [Source, Black]
     settings:
       base:
+        INFOPLIST_FILE: Support/LaunchInfo.plist
         PRODUCT_BUNDLE_IDENTIFIER: studio.ridgeward.table
         INFOPLIST_KEY_CFBundleDisplayName: Fortu Masti
         INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: "NO"

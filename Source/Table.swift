@@ -37,8 +37,14 @@ private let brass = Color(red: 0.96, green: 0.72, blue: 0.35)
 }
 
 @main struct RidgeWardApp: App {
-    @StateObject private var log = MatchBook()
-    var body: some Scene { WindowGroup { GameTable(log: log) } }
+  @StateObject private var log = MatchBook()
+  var body: some Scene {
+    WindowGroup {
+      LaunchContent {
+        GameTable(log: log)
+      }
+    }
+  }
 }
 
 struct GameTable: View {
